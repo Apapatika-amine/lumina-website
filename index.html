@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumina - Premium Digital Experience. Elevate your digital experience with stunning, immersive web experiences.">
+    <meta name="theme-color" content="#7c2d2d">
+    <title>Lumina - Premium Digital Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var theme = localStorage.getItem('theme');
+                if (theme !== 'light' && theme !== 'dark') {
+                    theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'light');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <a href="#hero" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" aria-label="Lumina - Home">
+                <span class="logo-icon" aria-hidden="true"></span>
+                <span class="logo-text">Lumina</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links" aria-label="Primary">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <div class="nav-auth-desktop">
+                    <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+                    <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+                </div>
+                <div class="nav-auth-mobile">
+                    <a href="login.html" class="btn btn-secondary btn-sm">Login</a>
+                    <a href="signup.html" class="btn btn-primary btn-sm">Sign Up</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="hero-badge">✨ Welcome to the Future</span>
+                    <h1 class="hero-title">
+                        Elevate Your <br>
+                        <span class="gradient-text">Digital Experience</span>
+                    </h1>
+                    <p class="hero-description">
+                        Create stunning, immersive web experiences with our premium design solutions. 
+                        Where creativity meets technology to deliver exceptional results.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#features" class="btn btn-primary">Get Started</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5000" data-suffix="+">0</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98" data-suffix="%">0</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="150" data-suffix="+">0</span>
+                            <span class="stat-label">Awards</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-content">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                            </svg>
+                            <span>Lightning Fast</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-content">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 6v6l4 2"></path>
+                            </svg>
+                            <span>Perfect Design</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-content">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                            <span>Secure &amp; Reliable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header reveal-on-scroll">
+                    <span class="section-badge">Features</span>
+                    <h2 class="section-title">Why Choose Lumina?</h2>
+                    <p class="section-description">Discover the features that set us apart and deliver exceptional results.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Lightning Fast Performance</h3>
+                        <p class="feature-description">Optimized code and advanced caching deliver blazing fast load times for better user experience.</p>
+                    </div>
+
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Secure by Design</h3>
+                        <p class="feature-description">Enterprise-grade security with SSL encryption and real-time threat protection.</p>
+                    </div>
+
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 12 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Modern Design</h3>
+                        <p class="feature-description">Beautiful, responsive designs that look perfect on any device and screen size.</p>
+                    </div>
+
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <circle cx="7" cy="12" r="2"></circle>
+                                <circle cx="17" cy="12" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Seamless Integration</h3>
+                        <p class="feature-description">Easily integrate with your existing tools and platforms for a unified workflow.</p>
+                    </div>
+
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Customer Support</h3>
+                        <p class="feature-description">Dedicated support team available 24/7 to help you succeed with your projects.</p>
+                    </div>
+
+                    <div class="feature-card reveal-on-scroll">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Analytics &amp; Insights</h3>
+                        <p class="feature-description">Built-in analytics dashboard to track performance and optimize your results.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="image-placeholder">
+                            <svg viewBox="0 0 400 300" fill="none" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="about-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#7c2d2d"/>
+                                        <stop offset="100%" style="stop-color:#450a0a"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="200" cy="150" r="100" fill="url(#about-gradient)" opacity="0.3"/>
+                                <circle cx="200" cy="150" r="70" fill="url(#about-gradient)"/>
+                                <path d="M200 80 L240 140 L160 140 Z" fill="#9c3d3d"/>
+                            </svg>
+                        </div>
+                        <div class="about-decoration circle-1" aria-hidden="true"></div>
+                        <div class="about-decoration circle-2" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-badge">About Us</span>
+                    <h2 class="section-title">Crafting Digital Excellence</h2>
+                    <p class="about-description">
+                        At Lumina, we believe that every digital experience should be an opportunity to inspire. 
+                        Founded by a team of passionate designers and developers, we combine cutting-edge technology 
+                        with timeless design principles to create experiences that captivate and convert.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Award-winning team</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Industry-leading standards</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <span class="feature-check">✓</span>
+                            <span>Innovation at the heart of everything we do</span>
+                        </div>
+                    </div>
+
+                    <p class="about-cta-text">
+                        Join us on a journey to create digital experiences that matter.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics" id="statistics">
+            <div class="container stats-container">
+                <div class="stat-box">
+                    <span class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </span>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="2500" data-suffix="+">0</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </span>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="8500" data-suffix="+">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </span>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="450" data-suffix="+">0</span>
+                        <span class="stat-label">Awards Won</span>
+                    </div>
+                </div>
+
+                <div class="stat-box">
+                    <span class="stat-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </span>
+                    <div class="stat-content">
+                        <span class="stat-number" data-target="98" data-suffix="%">0</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container testimonials-container">
+                <div class="section-header center reveal-on-scroll">
+                    <span class="section-badge">Testimonials</span>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <p class="section-description">Real stories from our amazing clients about their experiences with Lumina.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="testimonial-text">"Lumina transformed our online presence completely. The attention to detail and commitment to excellence is unmatched in the industry."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>Sarah Johnson</span>
+                                <span>CEO, TechCorp</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="testimonial-text">"The team at Lumina exceeded all our expectations. Their creativity and technical expertise helped us launch our product ahead of schedule."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>Michael Chen</span>
+                                <span>CTO, Innovate Inc</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="testimonial-text">"Professional, responsive, and incredibly talented. They created a website that truly reflects our brand and helps us convert more visitors."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>Emily Rodriguez</span>
+                                <span>Marketing Director, GrowFast</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal-on-scroll">
+                        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p class="testimonial-text">"Working with Lumina was an absolute pleasure. They listened to our needs and delivered beyond what we expected. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <span>David Williams</span>
+                                <span>Founder, StartupXYZ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="cta" id="contact">
+            <div class="cta-bg" aria-hidden="true"></div>
+            <div class="container cta-content">
+                <span class="cta-badge">Ready to Start?</span>
+                <h2 class="cta-title">Let's Build Something Amazing Together</h2>
+                <p class="cta-description">
+                    Join hundreds of satisfied clients who have transformed their digital presence with Lumina. 
+                    Let's discuss your project today.
+                </p>
+                <div class="cta-buttons">
+                    <a href="signup.html" class="btn btn-primary">Get Started Now</a>
+                    <a href="#contact" class="btn btn-secondary-outline">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="logo" aria-label="Lumina - Home">
+                    <span class="logo-icon" aria-hidden="true"></span>
+                    <span class="logo-text">Lumina</span>
+                </a>
+                <p class="footer-description">
+                    Crafting exceptional digital experiences that inspire and convert. 
+                    Where creativity meets technology.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.285c5.767-.902 10.125-5.867 10.125-11.873z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.555-2.005.958-3.127 1.18-.01-.025-.022-.044-.04-.064-1.024.545-2.333.848-3.715 1.033C12.158 2.104 9.262 1.165 6.378 1.844c-.453-.85-1.156-1.577-2.008-2.007C5.652 1.069 6.162.49 6.733.06C4.77 1.107 3.085 2.68 2.145 4.56c-2.21-.656-4.683-.05-6.486 1.63C.996 4.104.432 5.175 0 6.315c1.399 1.328 3.068 2.25 4.965 2.527-1.41 1.125-3.36 1.85-5.22 2.155C1.196 18.967 4.05 21.102 7.65 21.102c4.33 0 8.03-2.36 9.746-5.902-3.305-.32-6.19-2.285-7.593-5.095C12.35 15.433 16.116 18.102 20.61 18.102c1.933 0 3.74-.63 5.19-1.73C23.138 17.185 22.792 15.935 22.47 14.71c1.326-.404 2.54-.93 3.61-1.565C22.972 8.57 21.51 5.28 18.77 3.73l.49-3.173z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M20.447 20.452h-3.554v-5.561c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.96v3.26c-1.664-.101-3.401-.101-5.086-.101-1.678 0-3.402.101-5.074.101v-3.26c0-1.514-.284-2.96-2.136-2.96-1.825 0-1.854 1.71-1.854 3.037v5.56h-3.554c-.502 1.246-.812 2.596-1 3.985h3.414v7.867c0 1.139.846 2.932 3.043 2.932 2.236 0 4.695-1.514 4.695-5.587v-5.56zM13.387 13.86c1.155 0 2.098-.943 2.098-2.098 0-1.156-.943-2.098-2.098-2.098-1.156 0-2.098.943-2.098 2.098 0 1.155.943 2.098 2.098 2.098zm-7.555 0c1.156 0 2.098-.943 2.098-2.098 0-1.156-.943-2.098-2.098-2.098-1.157 0-2.098.943-2.098 2.098 0 1.156.942 2.098 2.098 2.098zm11.98 2.696c-.708 0-1.3-.596-1.3-1.312 0-.714.596-1.298 1.3-1.298.716 0 1.298.592 1.3 1.302 0 .716-.592 1.308-1.302 1.308zm-4.372 0c-.708 0-1.3-.596-1.3-1.312 0-.714.596-1.298 1.3-1.298.715 0 1.298.592 1.3 1.302 0 .716-.592 1.308-1.3 1.308z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <div class="footer-copyright">
+                    © 2026 Lumina. All rights reserved.
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="12 19 5 12 12 5"></polyline>
+            <polyline points="5 12 12 12 19 5"></polyline>
+        </svg>
+    </button>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
